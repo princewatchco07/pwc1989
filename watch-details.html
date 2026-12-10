@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Featured Watch | PRINCE WATCH CO.</title>
+  <link rel="icon" type="image/png" href="assets/logo/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{obsidian:'#09090B',muted:'#52525B',whatsapp:'#22C55E',whatsappHover:'#16A34A'},fontFamily:{serif:['"Playfair Display"','Georgia','serif'],sans:['"Plus Jakarta Sans"','Inter','sans-serif']}}}};</script>
+  <style>body{font-family:'Plus Jakarta Sans',Inter,sans-serif;color:#09090b} .official-logo-wrap{display:inline-flex;overflow:hidden;align-items:center;justify-content:center}.official-logo-img{width:100%;height:100%;object-fit:cover;object-position:50% 54%}.saas-btn{transition:all .2s}</style>
+  <style>
+    footer .flex.flex-col.items-start.gap-3 > a[href^="tel:"] { font-size: .875rem; font-weight: 400; color: #a3a3a3; }
+    #more > article > a > div:first-child { width: 100%; aspect-ratio: 1 / 1; overflow: hidden; }
+    #more > article > a > div:first-child img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
+  </style>
+</head>
+<body class="bg-white text-obsidian antialiased"><header
+    id="site-header"
+    class="sticky top-0 z-50 bg-white border-b border-neutral-200 transition-shadow duration-300"
+  >
+    <div class="mx-auto flex max-w-7xl items-center justify-between gap-2 px-2.5 py-2 min-[360px]:px-3 sm:px-6 sm:gap-6 lg:gap-8 lg:px-8">
+      <!-- Official Black-and-White Horizontal Logo Lockup (Emblem + PRINCE WATCH CO. / SINCE 1989) -->
+      <a
+        href="index.html#home"
+        class="official-logo-wrap group h-[50px] w-[150px] shrink-0 rounded-lg focus:outline-none focus:ring-2 focus:ring-obsidian/30 min-[360px]:h-[58px] min-[360px]:w-[174px] sm:h-[68px] sm:w-[206px] lg:h-[76px] lg:w-[232px]"
+        aria-label="PRINCE WATCH CO. &mdash; Since 1989 Home"
+      >
+        <img
+          src="assets/logo/logo.png"
+          alt="PRINCE WATCH CO. &mdash; SINCE 1989"
+          class="official-logo-img transition-opacity duration-200 group-hover:opacity-80"
+          onload="adjustLogoFraming(this)"
+          onerror="fallbackToUploadedLogo(this)"
+        />
+      </a>
+
+      <!-- Desktop Navigation (SaaS Pill-Hover Links) -->
+      <nav aria-label="Primary Navigation" class="hidden items-center gap-2 xl:gap-6 lg:flex">
+        <a href="index.html#home" class="rounded-full px-3 py-1.5 text-sm font-medium tracking-tight text-neutral-600 transition-colors hover:bg-neutral-100 hover:text-obsidian">Home</a>
+        <a href="index.html#collections" class="rounded-full px-3 py-1.5 text-sm font-medium tracking-tight text-neutral-600 transition-colors hover:bg-neutral-100 hover:text-obsidian">Collections</a>
+        <a href="index.html#featured-watches" class="rounded-full px-3 py-1.5 text-sm font-medium tracking-tight text-neutral-600 transition-colors hover:bg-neutral-100 hover:text-obsidian">Featured Watches</a>
+        <a href="index.html#sunglasses" class="rounded-full px-3 py-1.5 text-sm font-medium tracking-tight text-neutral-600 transition-colors hover:bg-neutral-100 hover:text-obsidian">Sunglasses</a>
+        <a href="index.html#services" class="rounded-full px-3 py-1.5 text-sm font-medium tracking-tight text-neutral-600 transition-colors hover:bg-neutral-100 hover:text-obsidian">Services</a>
+
+        <!-- Desktop "More &#9662;" Dropdown Menu -->
+        <div id="desktop-more-dropdown" class="relative">
+          <button
+            id="desktop-more-btn"
+            type="button"
+            aria-expanded="false"
+            aria-haspopup="true"
+            aria-controls="desktop-more-menu"
+            class="inline-flex items-center gap-1 rounded-full px-3 py-1.5 text-sm font-medium tracking-tight text-neutral-600 transition-colors hover:bg-neutral-100 hover:text-obsidian focus:outline-none focus:ring-2 focus:ring-obsidian/20"
+          >
+            <span>More</span>
+            <span id="desktop-more-caret" aria-hidden="true" class="text-xs leading-none transition-transform duration-200">&#9662;</span>
+          </button>
+
+          <div
+            id="desktop-more-menu"
+            role="menu"
+            aria-labelledby="desktop-more-btn"
+            class="invisible absolute right-0 top-full z-50 mt-2 w-48 origin-top-right scale-95 rounded-2xl border border-neutral-200/90 bg-white p-1.5 opacity-0 shadow-saas-lg transition-all duration-200 ease-out"
+          >
+            <a href="index.html#services" role="menuitem" class="desktop-more-link block rounded-xl px-3.5 py-2 text-sm font-medium text-neutral-700 transition-colors hover:bg-neutral-100 hover:text-obsidian">Services</a>
+            <a href="index.html#brands" role="menuitem" class="desktop-more-link block rounded-xl px-3.5 py-2 text-sm font-medium text-neutral-700 transition-colors hover:bg-neutral-100 hover:text-obsidian">Brands</a>
+            <a href="index.html#why-choose-us" role="menuitem" class="desktop-more-link block rounded-xl px-3.5 py-2 text-sm font-medium text-neutral-700 transition-colors hover:bg-neutral-100 hover:text-obsidian">Why Us</a>
+            <a href="index.html#reviews" role="menuitem" class="desktop-more-link block rounded-xl px-3.5 py-2 text-sm font-medium text-neutral-700 transition-colors hover:bg-neutral-100 hover:text-obsidian">Reviews</a>
+            <a href="index.html#contact" role="menuitem" class="desktop-more-link block rounded-xl px-3.5 py-2 text-sm font-medium text-neutral-700 transition-colors hover:bg-neutral-100 hover:text-obsidian">Contact</a>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Header Right Actions -->
+      <div class="flex shrink-0 items-center gap-2 sm:gap-3">
+        <!-- Prominent WhatsApp Enquiry Button -->
+        <a
+          href="https://wa.me/919483216178?text=Hello%20Prince%20Watch%20Co.%2C%20I%20would%20like%20to%20enquire%20about%20your%20watches%20and%20services."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="saas-btn inline-flex items-center gap-1 rounded-lg bg-[#25D366] px-2 py-1.5 text-[10px] font-semibold tracking-wide text-neutral-950 shadow-sm hover:bg-[#20bd5a] hover:text-neutral-950 hover:shadow-md focus:outline-none focus:ring-2 focus:ring-whatsapp/70 min-[360px]:gap-1.5 min-[360px]:px-2.5 min-[360px]:py-2 min-[360px]:text-[11px] sm:gap-2 sm:px-4 sm:py-2.5 sm:text-sm"
+        >
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.48 0 .14 5.34.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.28-1.65a11.88 11.88 0 0 0 5.78 1.47h.01c6.57 0 11.92-5.34 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Zm-8.46 18.32h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.89 9.89 0 0 1-1.52-5.26c0-5.47 4.45-9.92 9.92-9.92 2.65 0 5.14 1.03 7.01 2.91a9.86 9.86 0 0 1 2.9 7.01c0 5.47-4.45 9.92-9.92 9.92Zm5.44-7.43c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>
+          <span class="hidden uppercase tracking-wider sm:inline">WhatsApp Enquiry</span>
+          <span class="uppercase tracking-wider sm:hidden">WhatsApp</span>
+        </a>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          class="saas-btn inline-flex h-8 w-8 items-center justify-center rounded-lg border border-neutral-200 bg-white text-obsidian shadow-xs hover:border-obsidian hover:bg-neutral-50 min-[360px]:h-9 min-[360px]:w-9 sm:h-10 sm:w-10 lg:hidden"
+        >
+          <svg id="menu-icon-open" class="h-5 w-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menu-icon-close" class="hidden h-5 w-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden border-t border-neutral-200/80 bg-white/95 backdrop-blur-xl lg:hidden">
+      <nav aria-label="Mobile Navigation" class="mx-auto flex max-w-7xl flex-col space-y-1 px-4 py-5 sm:px-6">
+        <div class="mb-3 flex items-center border-b border-neutral-200 pb-3.5">
+          <div class="official-logo-wrap h-[64px] w-[196px]">
+            <img
+              src="assets/logo/logo.png"
+              alt="PRINCE WATCH CO. &mdash; SINCE 1989"
+              class="official-logo-img"
+              onload="adjustLogoFraming(this)"
+              onerror="fallbackToUploadedLogo(this)"
+            />
+          </div>
+        </div>
+        <a href="index.html#home" class="mobile-nav-link rounded-lg px-3.5 py-2.5 text-base font-medium text-neutral-700 transition-colors hover:bg-neutral-100 hover:text-obsidian">Home</a>
+        <a href="index.html#collections" class="mobile-nav-link rounded-lg px-3.5 py-2.5 text-base font-medium text-neutral-700 transition-colors hover:bg-neutral-100 hover:text-obsidian">Collections</a>
+        <a href="index.html#featured-watches" class="mobile-nav-link rounded-lg px-3.5 py-2.5 text-base font-medium text-neutral-700 transition-colors hover:bg-neutral-100 hover:text-obsidian">Featured Watches</a>
+        <a href="index.html#sunglasses" class="mobile-nav-link rounded-lg px-3.5 py-2.5 text-base font-medium text-neutral-700 transition-colors hover:bg-neutral-100 hover:text-obsidian">Sunglasses</a>
+        <a href="index.html#services" class="mobile-nav-link rounded-lg px-3.5 py-2.5 text-base font-medium text-neutral-700 transition-colors hover:bg-neutral-100 hover:text-obsidian">Services We Provide</a>
+        <a href="index.html#brands" class="mobile-nav-link rounded-lg px-3.5 py-2.5 text-base font-medium text-neutral-700 transition-colors hover:bg-neutral-100 hover:text-obsidian">Brands</a>
+        <a href="index.html#why-choose-us" class="mobile-nav-link rounded-lg px-3.5 py-2.5 text-base font-medium text-neutral-700 transition-colors hover:bg-neutral-100 hover:text-obsidian">Why Choose Us</a>
+        <a href="index.html#reviews" class="mobile-nav-link rounded-lg px-3.5 py-2.5 text-base font-medium text-neutral-700 transition-colors hover:bg-neutral-100 hover:text-obsidian">Google Reviews</a>
+        <a href="index.html#contact" class="mobile-nav-link rounded-lg px-3.5 py-2.5 text-base font-medium text-neutral-700 transition-colors hover:bg-neutral-100 hover:text-obsidian">Contact</a>
+        <div class="pt-4 mt-2 border-t border-neutral-200 flex flex-col gap-2">
+          <a
+            href="index.html#contact"
+            class="mobile-nav-link saas-btn flex items-center justify-center gap-2 rounded-lg border border-obsidian px-4 py-3 text-sm font-semibold uppercase tracking-widest text-obsidian hover:bg-obsidian hover:text-white"
+          >
+            <svg class="h-4 w-4 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 5.5A2.5 2.5 0 0 1 5.5 3h2.1c.6 0 1.1.4 1.3 1l.9 2.7c.2.6 0 1.2-.5 1.6l-1.3 1a14 14 0 0 0 6.7 6.7l1-1.3c.4-.5 1-.7 1.6-.5l2.7.9c.6.2 1 .7 1 1.3v2.1a2.5 2.5 0 0 1-2.5 2.5h-.5C9.7 21 3 14.3 3 6v-.5Z" />
+            </svg>
+            <span>Contact Us</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header><main>
+    <div class="mx-auto max-w-7xl px-4 py-7"><nav class="text-sm text-muted"><a href="index.html">Home</a> / <a href="index.html#featured-watches">Featured Watches</a> / <span id="crumb"></span></nav><a href="index.html#featured-watches" class="mt-4 inline-block text-sm font-semibold">&larr; Back to Featured Watches</a></div>
+    <section class="mx-auto grid max-w-7xl gap-8 px-4 py-16 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8 lg:py-20">
+  <div>
+    <div id="gallery" class="relative aspect-[4/5] overflow-hidden rounded-3xl bg-[#f8f9fa]">
+      <img id="mainImage" class="h-full w-full object-contain" alt="">
+      <button id="prev" aria-label="Previous image" class="absolute left-3 top-1/2 rounded-full bg-white p-3">&larr;</button>
+      <button id="next" aria-label="Next image" class="absolute right-3 top-1/2 rounded-full bg-white p-3">&rarr;</button>
+    </div>
+    <div id="thumbs" class="mt-4 grid grid-cols-4 gap-2.5"></div>
+  </div>
+  <div class="space-y-3 lg:sticky lg:top-28 lg:self-start">
+    <span class="inline-flex items-center gap-1.5 rounded-full bg-[#f8f9fa] px-3 py-1 text-xs uppercase tracking-widest">
+      <svg class="h-4 w-4 text-amber-700 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 20V7l8-4 8 4v13M8 20v-7h8v7M2 20h20" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="brand"></span>
+    </span>
+    <div><h1 id="title" class="font-serif text-3xl font-semibold sm:text-4xl"></h1><p id="price" class="mt-3 text-2xl font-semibold"></p></div>
+    <p id="desc" class="leading-relaxed text-muted"></p>
+    <div class="flex items-start gap-2.5 rounded-xl bg-[#f8f9fa] p-4 text-sm sm:p-5">
+      <svg class="mt-0.5 h-4 w-4 shrink-0 text-amber-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+      <span>Jali Complex, College Road, Opposite Civil Court, Hosapete &ndash; 583201</span>
+    </div>
+    <div class="grid gap-2.5 sm:grid-cols-2">
+      <a id="wa" class="saas-btn inline-flex items-center justify-center gap-2.5 rounded-xl bg-[#25D366] px-5 py-3 text-center font-semibold text-neutral-950">
+        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.48 0 .14 5.34.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.28-1.65a11.88 11.88 0 0 0 5.78 1.47h.01c6.57 0 11.92-5.34 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Zm-8.46 18.32h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.89 9.89 0 0 1-1.52-5.26c0-5.47 4.45-9.92 9.92-9.92 2.65 0 5.14 1.03 7.01 2.91a9.86 9.86 0 0 1 2.9 7.01c0 5.47-4.45 9.92-9.92 9.92Zm5.44-7.43c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg><span>Enquire on WhatsApp</span>
+      </a>
+      <a href="tel:+919483216178" class="inline-flex items-center justify-center gap-2.5 rounded-xl border border-neutral-200 px-5 py-3 text-center font-semibold"><svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5.5A2.5 2.5 0 0 1 5.5 3h2.1c.6 0 1.1.4 1.3 1l.9 2.7c.2.6 0 1.2-.5 1.6l-1.3 1a14 14 0 0 0 6.7 6.7l1-1.3c.4-.5 1-.7 1.6-.5l2.7.9c.6.2 1 .7 1 1.3v2.1a2.5 2.5 0 0 1-2.5 2.5h-.5C9.7 21 3 14.3 3 6v-.5Z"/></svg><span>Contact Us</span></a>
+    </div>
+    <div class="pt-2"><h2 class="font-serif text-xl font-semibold">Specifications</h2><dl id="specs" class="mt-4 grid grid-cols-2 overflow-hidden rounded-xl border border-neutral-200 bg-[#f8f9fa]"></dl></div>
+  </div>
+</section>
+    <section class="bg-[#f8f9fa] py-16 lg:py-20"><div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8"><h2 class="mb-2 font-serif text-3xl font-semibold">Style &amp; Detail Gallery</h2><p class="mb-10 max-w-2xl text-sm leading-relaxed text-muted sm:text-base lg:mb-12">Explore how this timepiece looks in everyday styling and up-close showroom presentation.</p><div id="shoot" class="grid grid-cols-2 gap-2.5 sm:gap-5"></div></div></section>
+    <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-20"><h2 class="mb-10 font-serif text-3xl font-semibold lg:mb-12">More Featured Watches</h2><div id="more" class="grid grid-cols-2 gap-2.5 sm:grid-cols-4 sm:gap-5"></div></section>
+  </main><footer class="bg-obsidian pt-20 pb-20 text-white">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12 pb-14">
+      <div>
+        <a href="index.html#home" class="inline-flex items-center justify-center rounded-xl bg-white px-3 py-1.5 shadow-sm transition-opacity hover:opacity-95" aria-label="PRINCE WATCH CO. Home">
+          <span class="official-logo-wrap h-[68px] w-[206px] sm:h-[76px] sm:w-[232px]"><img src="assets/logo/logo.png" alt="PRINCE WATCH CO. &mdash; SINCE 1989" class="official-logo-img" onload="adjustLogoFraming(this)" onerror="fallbackToUploadedLogo(this)" /></span>
+        </a>
+        <p class="mt-5 flex items-start gap-2.5 font-body text-sm leading-relaxed text-neutral-400">
+          <svg class="mt-1 h-4 w-4 shrink-0 text-white" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.686-6-10a6 6 0 1 1 12 0c0 4.314-6 10-6 10Z"/><circle cx="12" cy="11" r="2.2"/></svg>
+          <span>Jali Complex, College Road, Opposite Civil Court,<br />Hosapete, Karnataka &ndash; 583201, India.</span>
+        </p>
+        <p class="mt-3.5 inline-flex items-center gap-2.5 text-sm font-medium tracking-wider text-neutral-300">
+          <svg class="h-4 w-4 shrink-0 text-white" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" stroke-linejoin="round" d="M3 12h18M12 3a14.5 14.5 0 0 0 0 18M12 3a14.5 14.5 0 0 1 0 18"/></svg>
+          <span>princewatchco1989.com</span>
+        </p>
+      </div>
+      <div>
+        <h3 class="text-xs font-semibold uppercase tracking-[0.2em] text-neutral-300">WATCH BRANDS</h3>
+        <ul class="mt-4 space-y-2.5 text-sm text-neutral-400">
+          <li><a href="index.html#brands" class="transition-colors hover:text-white">Titan</a></li><li><a href="index.html#brands" class="transition-colors hover:text-white">Timex</a></li><li><a href="index.html#brands" class="transition-colors hover:text-white">Casio</a></li><li><a href="index.html#brands" class="transition-colors hover:text-white">Fastrack</a></li><li><a href="index.html#brands" class="transition-colors hover:text-white">Sonata</a></li><li><a href="index.html#brands" class="transition-colors hover:text-white">Ajanta</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-xs font-semibold uppercase tracking-[0.2em] text-neutral-300">NAVIGATION</h3>
+        <ul class="mt-4 space-y-2.5 text-sm text-neutral-400">
+          <li><a href="index.html#home" class="transition-colors hover:text-white">Home</a></li><li><a href="index.html#collections" class="transition-colors hover:text-white">Collections</a></li><li><a href="index.html#featured-watches" class="transition-colors hover:text-white">Featured Watches</a></li><li><a href="index.html#sunglasses" class="transition-colors hover:text-white">Sunglasses Collection</a></li><li><a href="index.html#services" class="transition-colors hover:text-white">Services We Provide</a></li><li><a href="index.html#why-choose-us" class="transition-colors hover:text-white">Why Choose Us</a></li><li><a href="index.html#reviews" class="transition-colors hover:text-white">Google Reviews</a></li><li><a href="index.html#contact" class="transition-colors hover:text-white">Contact</a></li>
+        </ul>
+      </div>
+      <div class="flex flex-col items-start gap-3">
+        <h3 class="text-xs font-semibold uppercase tracking-[0.2em] text-neutral-300">SHOWROOM CONTACT</h3>
+        <p class="text-xs uppercase tracking-wider text-neutral-400">CONTACT</p>
+        <a href="tel:+919483216178" class="inline-flex items-center gap-2.5 text-white font-medium transition hover:text-[#25D366]"><svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5.5A2.5 2.5 0 0 1 5.5 3h2.1c.6 0 1.1.4 1.3 1l.9 2.7c.2.6 0 1.2-.5 1.6l-1.3 1a14 14 0 0 0 6.7 6.7l1-1.3c.4-.5 1-.7 1.6-.5l2.7.9c.6.2 1 .7 1 1.3v2.1a2.5 2.5 0 0 1-2.5 2.5h-.5C9.7 21 3 14.3 3 6v-.5Z"/></svg><span>Contact Us</span></a>
+        <a href="https://wa.me/919483216178" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center justify-center gap-2.5 rounded-lg bg-[#25D366] px-4 py-2.5 text-xs font-semibold uppercase tracking-wider text-neutral-950 transition hover:bg-[#20bd5a]"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.48 0 .14 5.34.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.28-1.65a11.88 11.88 0 0 0 5.78 1.47h.01c6.57 0 11.92-5.34 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Zm-8.46 18.32h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.89 9.89 0 0 1-1.52-5.26c0-5.47 4.45-9.92 9.92-9.92 2.65 0 5.14 1.03 7.01 2.91a9.86 9.86 0 0 1 2.9 7.01c0 5.47-4.45 9.92-9.92 9.92Zm5.44-7.43c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg><span>WhatsApp Enquiry</span></a>
+        <p class="text-xs uppercase tracking-wider text-neutral-400">INSTAGRAM</p>
+        <a href="https://www.instagram.com/princewatchco.1989/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 text-neutral-300 transition hover:text-white"><svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>@princewatchco.1989</span></a>
+      </div>
+    </div>
+    <div class="mt-12 pt-6 border-t border-neutral-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-400 sm:pr-16">
+      <p>&copy; 2026 PRINCE WATCH CO. &bull; Since 1989 &bull; princewatchco1989.com. All rights reserved.</p>
+      <p>Jali Complex, College Road, Hosapete, Karnataka &ndash; 583201</p>
+    </div>
+  </div>
+</footer>  <a
+    href="https://wa.me/919483216178?text=Hello%20Prince%20Watch%20Co.%2C%20I%20would%20like%20to%20enquire%20about%20your%20watches%20and%20services."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat with PRINCE WATCH CO. on WhatsApp for general enquiries"
+    class="saas-btn hidden fixed bottom-3 right-3 z-50 h-11 w-11 items-center justify-center rounded-full bg-[#25D366] text-neutral-950 shadow-saas-lg ring-4 ring-white/80 hover:scale-105 hover:bg-[#20bd5a] hover:text-neutral-950 focus:outline-none focus:ring-4 focus:ring-whatsapp/40 sm:bottom-6 sm:right-6 sm:h-14 sm:w-14"
+  >
+    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.48 0 .14 5.34.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.28-1.65a11.88 11.88 0 0 0 5.78 1.47h.01c6.57 0 11.92-5.34 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Zm-8.46 18.32h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.89 9.89 0 0 1-1.52-5.26c0-5.47 4.45-9.92 9.92-9.92 2.65 0 5.14 1.03 7.01 2.91a9.86 9.86 0 0 1 2.9 7.01c0 5.47-4.45 9.92-9.92 9.92Zm5.44-7.43c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>
+  </a><script src="assets/js/watches-data.js"></script>
+  <script>
+    const OFFICIAL_LOGO_PATHS=['assets/logo/logo.png','logo.png','assets/logo/prince-watch-co-logo.png','prince-watch-co-logo.png','assets/logo/prince-watch-co-logo.jpeg','assets/logo/prince-watch-co-logo.jpg'];
+    function fallbackToUploadedLogo(img){if(!img)return;const next=Number(img.dataset.attempt||'0')+1;if(next<OFFICIAL_LOGO_PATHS.length){img.dataset.attempt=String(next);img.src=OFFICIAL_LOGO_PATHS[next]}else img.onerror=null}
+    function adjustLogoFraming(img){if(!img||!img.naturalWidth||!img.naturalHeight)return;const ratio=img.naturalWidth/img.naturalHeight;img.style.objectFit=ratio>=1.8?'contain':'cover';img.style.objectPosition=ratio>=1.8?'left center':'50% 54%'}
+    const menuBtn=document.getElementById('mobile-menu-btn'),mobileMenu=document.getElementById('mobile-menu'),iconOpen=document.getElementById('menu-icon-open'),iconClose=document.getElementById('menu-icon-close');
+    if(menuBtn&&mobileMenu){const toggleMenu=(forceClose=false)=>{const shouldClose=forceClose||!mobileMenu.classList.contains('hidden');mobileMenu.classList.toggle('hidden',shouldClose);iconOpen.classList.toggle('hidden',!shouldClose);iconClose.classList.toggle('hidden',shouldClose);menuBtn.setAttribute('aria-expanded',String(!shouldClose));};menuBtn.addEventListener('click',()=>toggleMenu());document.querySelectorAll('.mobile-nav-link').forEach(link=>link.addEventListener('click',()=>toggleMenu(true)));}
+    const watches=FEATURED_WATCHES||[],watch=watches.find(item=>item.id===new URLSearchParams(window.location.search).get('id'))||watches[0],formatPrice=value=>String.fromCharCode(8377)+Number(value).toLocaleString('en-IN');
+    if(watch){document.title=watch.name+' | PRINCE WATCH CO.';document.getElementById('crumb').textContent=watch.name;document.getElementById('brand').textContent=watch.brand;document.getElementById('title').textContent=watch.name;document.getElementById('price').textContent=formatPrice(watch.price);document.getElementById('desc').textContent=watch.description;
+      const images=[watch.mainImage,watch.detailImage||watch.mainImage,watch.photoshootImages[0]||watch.mainImage,watch.photoshootImages[1]||watch.mainImage];let current=0;const main=document.getElementById('mainImage');function showImage(index){current=(index+4)%4;main.src=images[current];main.className='h-full w-full '+(current<2?'object-contain':'object-cover');main.onerror=()=>featuredImageFallback(main,watch);document.querySelectorAll('[data-slide]').forEach((button,i)=>button.classList.toggle('ring-2',i===current))}
+      document.getElementById('thumbs').innerHTML=images.map((src,i)=>'<button data-slide="'+i+'" aria-label="Show image '+(i+1)+'" class="aspect-[4/5] overflow-hidden rounded-xl bg-[#f8f9fa]"><img src="'+src+'" class="h-full w-full '+(i<2?'object-contain':'object-cover')+'" onerror="featuredImageFallback(this,watch)"></button>').join('');document.querySelectorAll('[data-slide]').forEach(button=>button.onclick=()=>showImage(Number(button.dataset.slide)));document.getElementById('prev').onclick=()=>showImage(current-1);document.getElementById('next').onclick=()=>showImage(current+1);let touchX=0;document.getElementById('gallery').ontouchstart=event=>touchX=event.changedTouches[0].screenX;document.getElementById('gallery').ontouchend=event=>{const delta=event.changedTouches[0].screenX-touchX;if(Math.abs(delta)>45)showImage(current+(delta<0?1:-1))};showImage(0);
+      const enquiry=document.getElementById('wa');enquiry.href='https://wa.me/919483216178?text='+encodeURIComponent('Hello Prince Watch Co., I would like to enquire about '+watch.name+' priced at '+formatPrice(watch.price)+'.');enquiry.target='_blank';enquiry.rel='noopener noreferrer';document.getElementById('specs').innerHTML=Object.entries(watch.specs||{}).map(([key,value])=>'<div class="flex items-start gap-2 border-b border-r border-neutral-200 p-4"><svg class="mt-0.5 h-4 w-4 shrink-0 text-amber-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path stroke-linecap="round" d="M12 7v5l3 2"/></svg><div><dt class="text-xs font-semibold uppercase text-muted">'+key+'</dt><dd class="mt-1 text-sm font-medium">'+value+'</dd></div></div>').join('');document.getElementById('shoot').innerHTML=[0,1].map(i=>'<div class="aspect-[4/5] overflow-hidden rounded-2xl bg-white"><img src="'+(watch.photoshootImages[i]||watch.mainImage)+'" class="h-full w-full object-cover" onerror="featuredImageFallback(this,watch)"></div>').join('');document.getElementById('more').innerHTML=watches.filter(item=>item.id!==watch.id).slice(0,4).map(item=>'<article class="flex h-full flex-col overflow-hidden rounded-2xl border border-neutral-200 bg-white"><a class="flex flex-1 flex-col" href="watch-details.html?id='+item.id+'"><div class="aspect-[4/5] bg-[#f8f9fa]"><img src="'+item.mainImage+'" alt="'+item.name+'" class="h-full w-full object-contain" onerror="featuredImageFallback(this,FEATURED_WATCHES.find(entry=>entry.id===\''+item.id+'\'))"></div><div class="flex flex-col flex-1 p-4 sm:p-5"><p class="text-xs uppercase text-muted">'+item.brand+'</p><h3 class="mt-1 font-serif font-semibold">'+item.name+'</h3><p class="mt-2 font-semibold">'+formatPrice(item.price)+'</p></div></a><div class="mt-auto pt-4 grid grid-cols-2 gap-2"><a href="watch-details.html?id='+item.id+'" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-3 rounded-lg text-xs font-semibold whitespace-nowrap transition border border-neutral-300 text-neutral-900 hover:bg-neutral-900 hover:text-white"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.5 12s3.5-7 9.5-7 9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="2.5"/></svg>View Details</a><a href="https://wa.me/919483216178?text='+encodeURIComponent('Enquire about '+item.name+' priced '+formatPrice(item.price))+'" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-3 rounded-lg text-xs font-semibold whitespace-nowrap transition bg-[#25D366] text-neutral-950 hover:bg-[#20bd5a] hover:text-neutral-950"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.48 0 .14 5.34.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.28-1.65a11.88 11.88 0 0 0 5.78 1.47h.01c6.57 0 11.92-5.34 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Zm-8.46 18.32h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.89 9.89 0 0 1-1.52-5.26c0-5.47 4.45-9.92 9.92-9.92 2.65 0 5.14 1.03 7.01 2.91a9.86 9.86 0 0 1 2.9 7.01c0 5.47-4.45 9.92-9.92 9.92Zm5.44-7.43c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>WhatsApp</a></div></article>').join('')}
+    document.querySelectorAll('#more article').forEach((card)=>{
+      const productLink=card.querySelector(':scope > a');
+      const linkedDetails=productLink?.querySelector(':scope > div:last-child');
+      const actions=card.querySelector(':scope > div.mt-auto');
+      if(!productLink||!linkedDetails||!actions)return;
+      productLink.className='block';
+      linkedDetails.remove();
+      linkedDetails.className='flex flex-1 flex-col';
+      const price=linkedDetails.querySelector('p:last-child');
+      if(price)price.className='mt-auto pt-3 font-semibold';
+      const cardBody=document.createElement('div');
+      cardBody.className='p-3.5 sm:p-4 flex flex-1 flex-col';
+      actions.remove();
+      actions.className='flex flex-col gap-2 w-full';
+      actions.querySelectorAll('a').forEach((button)=>{
+        const variant=button.target==='_blank'?'bg-[#25D366] text-neutral-950 hover:bg-[#20bd5a] hover:text-neutral-950':'border border-neutral-300 text-neutral-900 hover:bg-neutral-900 hover:text-white';
+        button.className='w-full py-2.5 px-3 rounded-lg text-xs sm:text-sm font-medium flex items-center justify-center gap-2 transition '+variant;
+      });
+      cardBody.append(linkedDetails,actions);
+      card.append(cardBody);
+    });
+    document.getElementById('current-year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
